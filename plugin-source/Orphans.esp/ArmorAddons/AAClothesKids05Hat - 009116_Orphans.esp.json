@@ -1,0 +1,31 @@
+{
+  "FormKey": "009116:Orphans.esp",
+  "VersionControl": 8460,
+  "EditorID": "AAClothesKids05Hat",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop"
+    ]
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Clothes\\KidHats\\HatKids05.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "AdditionalRaces": [
+    "11EB96:Fallout4.esm"
+  ],
+  "BoneData": {}
+}

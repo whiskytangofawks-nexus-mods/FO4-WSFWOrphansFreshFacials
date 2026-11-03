@@ -1,0 +1,25 @@
+{
+  "FormKey": "00D5C2:Orphans.esp",
+  "VersionControl": 11098,
+  "EditorID": "LCharWorkshopNPCChild",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "006AE3:Orphans.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "006AE2:Orphans.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

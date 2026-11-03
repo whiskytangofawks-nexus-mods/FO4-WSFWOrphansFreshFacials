@@ -1,0 +1,118 @@
+{
+  "FormKey": "118F57:Fallout4.esm",
+  "MajorRecordFlagsRaw": 805314560,
+  "VersionControl": 8422,
+  "EditorID": "WorkshopNpcBedSleepingBagSleep01",
+  "Version2": 14,
+  "Fallout4MajorRecordFlags": [
+    "0x2000",
+    "0x10000000",
+    "0x20000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-40, -67, 0",
+    "Second": "29, 68, 14"
+  },
+  "PreviewTransform": "128D6B:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sleeping Bag"
+  },
+  "Model": {
+    "File": "Furniture\\SleepingBag01.nif",
+    "Data": "0x04000000030000000000000001000000010000002C6E455A646473000BD80002F5024339646473000BD80002EBEB96D9646473000BD80002B5EB3C6E6267736DC23D6406"
+  },
+  "Keywords": [
+    "03ADA2:Fallout4.esm",
+    "021B18:Fallout4.esm",
+    "020592:Fallout4.esm",
+    "000816:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000334:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "MustExitToTalk",
+    "IsSleepFurniture"
+  ],
+  "EnabledEntryPoints": [
+    "Right",
+    "Left"
+  ],
+  "MarkerEntryPoints": [
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    },
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    },
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    }
+  ],
+  "MarkerModel": "Markers\\MarkerSleep01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "EntryTypes": [
+        "Right",
+        "Left",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "0x2000",
+    "MustExitToTalk",
+    "ChildCanUse"
+  ]
+}

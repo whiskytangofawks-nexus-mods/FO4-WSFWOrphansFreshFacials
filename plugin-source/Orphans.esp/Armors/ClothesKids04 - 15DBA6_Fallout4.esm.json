@@ -1,0 +1,33 @@
+{
+  "FormKey": "15DBA6:Fallout4.esm",
+  "VersionControl": 8461,
+  "EditorID": "ClothesKids04",
+  "Version2": 3,
+  "PreviewTransform": "019039:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Kid's Pajamas"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "15DBA5:Fallout4.esm"
+    }
+  ],
+  "Value": 5,
+  "Weight": 1.0,
+  "Unused": "0x000000"
+}

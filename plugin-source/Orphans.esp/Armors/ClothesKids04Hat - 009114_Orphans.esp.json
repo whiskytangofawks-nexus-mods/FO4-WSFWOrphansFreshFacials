@@ -1,0 +1,41 @@
+{
+  "FormKey": "009114:Orphans.esp",
+  "VersionControl": 8461,
+  "EditorID": "ClothesKids04Hat",
+  "PreviewTransform": "186DD6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Kid's Yellow Cap"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Clothes\\BaseballUniform\\HatGo.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop"
+    ]
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Keywords": [
+    "12EEE8:Fallout4.esm",
+    "07820B:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "009115:Orphans.esp"
+    }
+  ],
+  "Value": 15,
+  "Weight": 0.5,
+  "Unused": "0x000000"
+}

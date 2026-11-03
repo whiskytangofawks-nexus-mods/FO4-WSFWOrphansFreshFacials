@@ -1,0 +1,28 @@
+{
+  "FormKey": "009923:Orphans.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8492,
+  "EditorID": "BoyHair15",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "BoyHair15"
+  },
+  "Model": {
+    "File": "Actors\\Character\\CharacterAssets\\Hair\\Male\\Child\\BoyHair15.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "Male"
+  ],
+  "Type": "Hair",
+  "ExtraParts": [
+    "009924:Orphans.esp"
+  ],
+  "ValidRaces": "0A803C:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

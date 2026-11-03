@@ -1,0 +1,193 @@
+{
+  "FormKey": "009168:Orphans.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9591,
+  "EditorID": "OotC-Settler-Female-011",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Female",
+    "AutoCalcStats",
+    "Protected"
+  ],
+  "XpValueOffset": 5,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 2
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "8126",
+  "Unknown": -17734,
+  "Factions": [
+    {
+      "Faction": "0035DE:Fallout4.esm"
+    },
+    {
+      "Faction": "02E005:Fallout4.esm"
+    },
+    {
+      "Faction": "02F126:Fallout4.esm",
+      "Rank": -1
+    },
+    {
+      "Faction": "0337F3:Fallout4.esm"
+    },
+    {
+      "Faction": "062555:Fallout4.esm",
+      "Rank": -1
+    },
+    {
+      "Faction": "062556:Fallout4.esm"
+    },
+    {
+      "Faction": "0C8608:Fallout4.esm"
+    },
+    {
+      "Faction": "18B88A:Fallout4.esm"
+    }
+  ],
+  "Voice": "013AE9:Fallout4.esm",
+  "DefaultTemplate": "00E4F7:Orphans.esp",
+  "TemplateActors": {
+    "StatsTemplate": "00E4F7:Orphans.esp",
+    "FactionsTemplate": "00E4F7:Orphans.esp",
+    "SpellListTemplate": "00E4F7:Orphans.esp",
+    "AiDataTemplate": "00E4F7:Orphans.esp",
+    "AiPackagesTemplate": "00E4F7:Orphans.esp",
+    "BaseDataTemplate": "00E4F7:Orphans.esp",
+    "InventoryTemplate": "00E4F7:Orphans.esp",
+    "ScriptTemplate": "00E4F7:Orphans.esp",
+    "DefPackListTemplate": "00E4F7:Orphans.esp",
+    "AttackDataTemplate": "00E4F7:Orphans.esp",
+    "KeywordsTemplate": "00E4F7:Orphans.esp"
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Skin": "107FE0:Fallout4.esm",
+  "AttackRace": "11D83F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "02332A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "038A0B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0098BA:Orphans.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00E4FB:Orphans.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "023331:Fallout4.esm"
+  ],
+  "Keywords": [
+    "1B5CB8:Fallout4.esm"
+  ],
+  "Class": "01326B:Fallout4.esm",
+  "CalculatedHealth": 100,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "0BF657:Fallout4.esm",
+    "0BF658:Fallout4.esm",
+    "0BF659:Fallout4.esm",
+    "17B416:Fallout4.esm",
+    "00914E:Orphans.esp",
+    "00914F:Orphans.esp",
+    "009150:Orphans.esp"
+  ],
+  "HairColor": "0A0439:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 3.4028235E+38,
+    "Muscular": 3.4028235E+38,
+    "Fat": 3.4028235E+38
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "00E4FC:Orphans.esp",
+  "TextureLighting": "#D6C5C0",
+  "FaceTintingLayers": [
+    {
+      "DataType": "Value",
+      "Index": 1192,
+      "Value": 1.0,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "Value",
+      "Index": 1212,
+      "Value": 1.0,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1225,
+      "Value": 1.0,
+      "Color": "#00D6C5C0",
+      "TemplateColorIndex": 1232
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

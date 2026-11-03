@@ -1,0 +1,33 @@
+{
+  "FormKey": "167A76:Fallout4.esm",
+  "VersionControl": 8461,
+  "EditorID": "ClothesKids02",
+  "Version2": 3,
+  "PreviewTransform": "019039:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Street Urchin Brown Rags"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "167A72:Fallout4.esm"
+    }
+  ],
+  "Value": 5,
+  "Weight": 1.0,
+  "Unused": "0x000000"
+}

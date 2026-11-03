@@ -1,0 +1,447 @@
+{
+  "FormKey": "0091E2:WorkshopFramework.esm",
+  "EditorID": "WSFW_NPCManager",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "WorkshopFramework:npcmanager",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BedAV",
+            "Object": "000334:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BrahminActorBase",
+            "Object": "0091E5:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "brahminPopulation",
+            "Object": "12722D:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CaravanActorAliases",
+            "Object": "0091E2:WorkshopFramework.esm",
+            "Alias": 1
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CaravanActorRenameAliases",
+            "Object": "0091E2:WorkshopFramework.esm",
+            "Alias": 2
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CaravanBrahminAliases",
+            "Object": "0091E2:WorkshopFramework.esm",
+            "Alias": 3
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CaravanDestinationIDAV",
+            "Object": "0A56F9:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CurrentLocation",
+            "Object": "000F99:WorkshopFramework.esm",
+            "Alias": 0
+          },
+          {
+            "MutagenObjectType": "ScriptFloatListProperty",
+            "Name": "DefaultFirstSettlersRecruitmentChances",
+            "Data": [
+              100.0,
+              40.0,
+              20.0
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DefaultSettlerGuardRecord",
+            "Object": "1167A5:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DefaultSettlerRecord",
+            "Object": "020593:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FoodAV",
+            "Object": "000331:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "gCurrentVersion",
+            "Object": "001733:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Happiness",
+            "Object": "000335:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "happinessModifier",
+            "Object": "127237:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HappinessTarget",
+            "Object": "127238:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "InjectionManager",
+            "Object": "0091E3:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LastAttackDaysSince",
+            "Object": "127239:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MasterQuest",
+            "Object": "000F99:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PlayerRef",
+            "Object": "000014:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Population",
+            "Object": "12723E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PopulationDamage",
+            "Object": "127232:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ResourceManager",
+            "Object": "005C1F:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "robotPopulation",
+            "Object": "12723F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SafetyAV",
+            "Object": "000333:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ScavengeAV",
+            "Object": "086748:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SettlerActorBase",
+            "Object": "0091E6:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SettlerGuardActorBase",
+            "Object": "0091E7:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStringListProperty",
+            "Name": "sForceOverrideInjectedSettlerPlugins",
+            "Data": [
+              "BetterSettlers.esp",
+              "ArchUniqueSettlers.esp",
+              "ArchUniqueSettlers.esl",
+              "AA Lots More Settlers and Enemies.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS.esp",
+              "Beautiful Female Settlers v. 2.0 - Non Replacer.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - VMSR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - VMSR - NGR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - VMSR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - VMSR - NGR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - NMR - NGR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - NGR.esp",
+              "NewFace_Settlers.esp"
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SynthDeathItem",
+            "Object": "1357E6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SynthPopulation",
+            "Object": "0CFF76:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ThreadManager",
+            "Object": "001736:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "unassignedPopulation",
+            "Object": "127240:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopActorApply",
+            "Object": "0091E2:WorkshopFramework.esm",
+            "Alias": 5
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopAssignCaravan",
+            "Object": "12DDD0:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopAssignHome",
+            "Object": "12DDD1:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopAssignHomePermanentActor",
+            "Object": "14FC3B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopCaravanKeyword",
+            "Object": "061C0C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopCaravanRefType",
+            "Object": "12AFB2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopCurrentWorkshopID",
+            "Object": "03E0CE:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopEnemyFaction",
+            "Object": "1357E7:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopGuardPreference",
+            "Object": "113342:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "workshopItemKeyword",
+            "Object": "054BA6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopLinkCenter",
+            "Object": "038C0B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopLinkHome",
+            "Object": "02058F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopLinkSandbox",
+            "Object": "22B5A7:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopLinkSpawn",
+            "Object": "02A198:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopNewSettlerAlias",
+            "Object": "02058E:Fallout4.esm",
+            "Alias": 70
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopProhibitRename",
+            "Object": "249F0B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopRadioRating",
+            "Object": "127241:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopSynthRefType",
+            "Object": "1346C9:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopType02",
+            "Object": "249FD7:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopWorkObject",
+            "Object": "020592:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_AutoAssign_Beds",
+            "Object": "0092A9:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_AutoAssign_Defense",
+            "Object": "0092AA:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_AutoAssign_Food",
+            "Object": "0092AB:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_RecruitSettlersOnFirstBeaconActivation",
+            "Object": "009A5A:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_RobotsCountTowardsMaxPopulation",
+            "Object": "0091E4:WorkshopFramework.esm"
+          }
+        ]
+      }
+    ],
+    "Versioning": [
+      "Break0"
+    ],
+    "Script": {
+      "Name": ""
+    }
+  },
+  "Data": {
+    "Priority": 41,
+    "Unused": 139
+  },
+  "UnusedConditions": [],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestCollectionAlias",
+      "Collection": [
+        {
+          "AliasID": 1,
+          "MaxInitialFillCount": 0
+        }
+      ]
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 1,
+      "Name": "CaravanActors",
+      "Flags": [
+        "Optional",
+        "ExternalAliasLinked"
+      ],
+      "External": {
+        "Quest": "02058E:Fallout4.esm",
+        "AliasID": 44
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestCollectionAlias",
+      "Collection": [
+        {
+          "AliasID": 2,
+          "MaxInitialFillCount": 0
+        }
+      ]
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 2,
+      "Name": "CaravanActorsRename",
+      "Flags": [
+        "Optional",
+        "ExternalAliasLinked"
+      ],
+      "External": {
+        "Quest": "02058E:Fallout4.esm",
+        "AliasID": 83
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestCollectionAlias",
+      "Collection": [
+        {
+          "AliasID": 3,
+          "MaxInitialFillCount": 0
+        }
+      ]
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 3,
+      "Name": "CaravanBrahmin",
+      "Flags": [
+        "Optional",
+        "ExternalAliasLinked"
+      ],
+      "External": {
+        "Quest": "02058E:Fallout4.esm",
+        "AliasID": 52
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 5,
+      "Name": "WorkshopActorApply",
+      "Flags": [
+        "Optional",
+        "CanApplyDataToNonAliasedRefs"
+      ],
+      "Factions": [
+        "0337F3:Fallout4.esm"
+      ],
+      "PackageData": [
+        "114A6B:Fallout4.esm",
+        "1C4032:Fallout4.esm",
+        "249E4A:Fallout4.esm",
+        "022EE8:WorkshopFramework.esm",
+        "022EE9:WorkshopFramework.esm",
+        "022EEA:WorkshopFramework.esm",
+        "022EEB:WorkshopFramework.esm",
+        "05C2A5:Fallout4.esm",
+        "08674E:Fallout4.esm",
+        "022EEC:WorkshopFramework.esm",
+        "022EED:WorkshopFramework.esm",
+        "020C3F:Fallout4.esm",
+        "038C0E:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "FormKey": "00912E:Orphans.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8491,
+  "EditorID": "GirlHair17",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "GirlHair17"
+  },
+  "Model": {
+    "File": "Actors\\Character\\CharacterAssets\\Hair\\Female\\Child\\Girlhair17.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "Female"
+  ],
+  "Type": "Hair",
+  "ExtraParts": [
+    "00912F:Orphans.esp",
+    "009130:Orphans.esp",
+    "009131:Orphans.esp"
+  ],
+  "ValidRaces": "0A803C:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

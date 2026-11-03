@@ -1,0 +1,25 @@
+{
+  "FormKey": "0090FE:Orphans.esp",
+  "VersionControl": 8460,
+  "EditorID": "co_chem_Kidsclothes01",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "167A75:Fallout4.esm",
+  "WorkbenchKeyword": "102158:Fallout4.esm",
+  "Categories": [
+    "0090FD:Orphans.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

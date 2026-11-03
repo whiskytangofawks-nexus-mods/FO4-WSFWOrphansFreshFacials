@@ -1,0 +1,11 @@
+{
+  "FormKey": "0090FD:Orphans.esp",
+  "VersionControl": 8461,
+  "EditorID": "RecipeChildClothes",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "KIDS"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "00A85F:Orphans.esp",
+  "VersionControl": 11115,
+  "EditorID": "ClothesKids02-Caravan",
+  "PreviewTransform": "019039:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Street Urchin Brown Rags"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00A85E:Orphans.esp"
+    }
+  ],
+  "Value": 5,
+  "Weight": 1.0,
+  "Unused": "0x000000"
+}

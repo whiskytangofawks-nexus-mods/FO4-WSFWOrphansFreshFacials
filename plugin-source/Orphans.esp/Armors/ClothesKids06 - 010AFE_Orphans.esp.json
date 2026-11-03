@@ -1,0 +1,40 @@
+{
+  "FormKey": "010AFE:Orphans.esp",
+  "VersionControl": 8497,
+  "EditorID": "ClothesKids06",
+  "PreviewTransform": "019039:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Kid's Pink Dress"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "clothes\\kidoutfit01\\kidsGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0090EB:Orphans.esp"
+    }
+  ],
+  "Value": 5,
+  "Weight": 1.0,
+  "Unused": "0x000000"
+}

@@ -1,0 +1,29 @@
+{
+  "FormKey": "179D22:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8491,
+  "EditorID": "GirlHair01",
+  "Version2": 7,
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "GirlHair01"
+  },
+  "Model": {
+    "File": "Actors\\Character\\CharacterAssets\\Hair\\Female\\Child\\GirlHair01.nif",
+    "Data": "0x040000000500000000000000020000000100000073CD588E64647300BF527BC5982985E364647300BF527BC5AAA15EED64647300BF527BC5A0EDC32664647300BF527BC5AC88529D64647300BF527BC5CA38E2476267736D30F9B8BB"
+  },
+  "Flags": [
+    "Female"
+  ],
+  "Type": "Hair",
+  "ExtraParts": [
+    "179D21:Fallout4.esm"
+  ],
+  "ValidRaces": "0A803C:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

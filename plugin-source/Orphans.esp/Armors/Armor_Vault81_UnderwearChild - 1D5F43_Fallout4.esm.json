@@ -1,0 +1,68 @@
+{
+  "FormKey": "1D5F43:Fallout4.esm",
+  "VersionControl": 8493,
+  "EditorID": "Armor_Vault81_UnderwearChild",
+  "Version2": 7,
+  "PreviewTransform": "186DD7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vault 81 Jumpsuit"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "TorsoUnderArmor",
+      "LeftArmUnderArmor",
+      "RightArmUnderArmor",
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor"
+    ]
+  },
+  "Race": "11D83F:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "0C5625:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "07FACA:Fallout4.esm",
+    "204C22:Fallout4.esm",
+    "22BC98:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "23C063:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "1D5F42:Fallout4.esm"
+    }
+  ],
+  "Value": 20,
+  "Weight": 1.0,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 10
+    },
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 5
+    }
+  ],
+  "AttachParentSlots": [
+    "022821:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "18E59C:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "FormKey": "11D804:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8492,
+  "EditorID": "ChildHeadRear",
+  "Version2": 8,
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "ChildHeadRear"
+  },
+  "Model": {
+    "File": "Actors\\Character\\CharacterAssets\\FaceParts\\ChildHeadRear.nif",
+    "Data": "0x0400000003000000000000000100000001000000CA7A2ADC646473002E5BDE0C13162CBF646473002E5BDE0C0DFFF95F646473002E5BDE0C04218DCE6267736D506C24B2"
+  },
+  "Flags": [
+    "UseSolidTint",
+    "0x20"
+  ],
+  "Type": "HeadRear",
+  "TextureSet": "11D7FF:Fallout4.esm",
+  "ValidRaces": "0A803C:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

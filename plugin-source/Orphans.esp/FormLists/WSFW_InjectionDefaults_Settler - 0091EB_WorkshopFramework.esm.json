@@ -1,0 +1,12 @@
+{
+  "FormKey": "0091EB:WorkshopFramework.esm",
+  "VersionControl": 11319,
+  "EditorID": "WSFW_InjectionDefaults_Settler",
+  "Items": [
+    "1243CD:Fallout4.esm",
+    "1243CC:Fallout4.esm",
+    "1243CB:Fallout4.esm",
+    "1243CA:Fallout4.esm",
+    "00D5C2:Orphans.esp"
+  ]
+}

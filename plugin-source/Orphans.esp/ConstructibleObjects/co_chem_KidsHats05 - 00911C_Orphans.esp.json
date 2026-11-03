@@ -1,0 +1,29 @@
+{
+  "FormKey": "00911C:Orphans.esp",
+  "VersionControl": 8461,
+  "EditorID": "co_chem_KidsHats05",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAB7:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "00910F:Orphans.esp",
+  "WorkbenchKeyword": "102158:Fallout4.esm",
+  "Categories": [
+    "0090FD:Orphans.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ModKey": "Orphans.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Stats": {
+      "NextFormID": 62573
+    },
+    "Author": "PallidaCulus",
+    "Description": "Brings more children into the common wealth.\r\n\r\n",
+    "INTV": "0x01000000"
+  }
+}
