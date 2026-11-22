@@ -18,11 +18,6 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "brahminPopulation",
-            "Object": "12722D:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "CaravanActorAliases",
             "Object": "0091E2:WorkshopFramework.esm",
             "Alias": 1
@@ -76,18 +71,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "gCurrentVersion",
-            "Object": "001733:WorkshopFramework.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "Happiness",
             "Object": "000335:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "happinessModifier",
-            "Object": "127237:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -131,11 +116,6 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "robotPopulation",
-            "Object": "12723F:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "SafetyAV",
             "Object": "000333:Fallout4.esm"
           },
@@ -155,30 +135,6 @@
             "Object": "0091E7:WorkshopFramework.esm"
           },
           {
-            "MutagenObjectType": "ScriptStringListProperty",
-            "Name": "sForceOverrideInjectedSettlerPlugins",
-            "Data": [
-              "BetterSettlers.esp",
-              "ArchUniqueSettlers.esp",
-              "ArchUniqueSettlers.esl",
-              "AA Lots More Settlers and Enemies.esp",
-              "Beautiful Female Settlers v. 2.0 - NO BS.esp",
-              "Beautiful Female Settlers v. 2.0 - Non Replacer.esp",
-              "Beautiful Female Settlers v. 2.0 - NO BS - VMSR.esp",
-              "Beautiful Female Settlers v. 2.0 - NO BS - VMSR - NGR.esp",
-              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
-              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
-              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
-              "Beautiful Female Settlers v. 2.0 - BS Compatible.esp",
-              "Beautiful Female Settlers v. 2.0 - BS Compatible - VMSR.esp",
-              "Beautiful Female Settlers v. 2.0 - BS Compatible - VMSR - NGR.esp",
-              "Beautiful Female Settlers v. 2.0 - BS Compatible - NMR.esp",
-              "Beautiful Female Settlers v. 2.0 - BS Compatible - NMR - NGR.esp",
-              "Beautiful Female Settlers v. 2.0 - BS Compatible - NGR.esp",
-              "NewFace_Settlers.esp"
-            ]
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "SynthDeathItem",
             "Object": "1357E6:Fallout4.esm"
@@ -195,8 +151,28 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "unassignedPopulation",
-            "Object": "127240:Fallout4.esm"
+            "Name": "WSFW_Setting_AutoAssign_Beds",
+            "Object": "0092A9:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_AutoAssign_Defense",
+            "Object": "0092AA:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_AutoAssign_Food",
+            "Object": "0092AB:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_RecruitSettlersOnFirstBeaconActivation",
+            "Object": "009A5A:WorkshopFramework.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WSFW_Setting_RobotsCountTowardsMaxPopulation",
+            "Object": "0091E4:WorkshopFramework.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -243,11 +219,6 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkshopGuardPreference",
             "Object": "113342:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "workshopItemKeyword",
-            "Object": "054BA6:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -307,35 +278,67 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WSFW_Setting_AutoAssign_Beds",
-            "Object": "0092A9:WorkshopFramework.esm"
+            "Name": "brahminPopulation",
+            "Object": "12722D:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WSFW_Setting_AutoAssign_Defense",
-            "Object": "0092AA:WorkshopFramework.esm"
+            "Name": "gCurrentVersion",
+            "Object": "001733:WorkshopFramework.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WSFW_Setting_AutoAssign_Food",
-            "Object": "0092AB:WorkshopFramework.esm"
+            "Name": "happinessModifier",
+            "Object": "127237:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WSFW_Setting_RecruitSettlersOnFirstBeaconActivation",
-            "Object": "009A5A:WorkshopFramework.esm"
+            "Name": "robotPopulation",
+            "Object": "12723F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStringListProperty",
+            "Name": "sForceOverrideInjectedSettlerPlugins",
+            "Data": [
+              "BetterSettlers.esp",
+              "ArchUniqueSettlers.esp",
+              "ArchUniqueSettlers.esl",
+              "AA Lots More Settlers and Enemies.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS.esp",
+              "Beautiful Female Settlers v. 2.0 - Non Replacer.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - VMSR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - VMSR - NGR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - NO BS - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - VMSR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - VMSR - NGR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - NMR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - NMR - NGR.esp",
+              "Beautiful Female Settlers v. 2.0 - BS Compatible - NGR.esp",
+              "NewFace_Settlers.esp"
+            ]
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WSFW_Setting_RobotsCountTowardsMaxPopulation",
-            "Object": "0091E4:WorkshopFramework.esm"
+            "Name": "unassignedPopulation",
+            "Object": "127240:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "workshopItemKeyword",
+            "Object": "054BA6:Fallout4.esm"
           }
         ]
       }
     ],
     "Versioning": [
       "Break0"
-    ]
+    ],
+    "Script": {
+      "Name": ""
+    }
   },
   "Data": {
     "Priority": 41,
