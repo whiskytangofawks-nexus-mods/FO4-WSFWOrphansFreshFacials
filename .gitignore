@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/WSFW\ -\ Orphans\ -\ Fresh\ Facials.manifest.json
+!/.github/
+!/.github/**
